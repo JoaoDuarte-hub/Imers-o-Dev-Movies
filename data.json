@@ -1,0 +1,263 @@
+[
+  {
+    "nome": "Interestelar",
+    "ano": 2014,
+    "descricao": "Um grupo de astronautas viaja através de um buraco de minhoca em busca de um novo lar para a humanidade, enquanto a Terra enfrenta uma crise ambiental catastrófica. O filme explora temas de tempo, amor e a sobrevivência da espécie humana.",
+    "imagem": "https://image.tmdb.org/t/p/original/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "link": "https://www.imdb.com/title/tt0816692/",
+    "diretor": "Christopher Nolan",
+    "genero": ["Ficção Científica", "Drama", "Aventura"]
+  },
+  {
+    "nome": "Homem-Aranha: Sem Volta Para Casa",
+    "ano": 2021,
+    "descricao": "Com a identidade do Homem-Aranha revelada, Peter Parker pede ajuda ao Doutor Estranho. Quando um feitiço dá errado, inimigos perigosos de outros mundos começam a aparecer, forçando Peter a descobrir o que realmente significa ser o Homem-Aranha.",
+    "imagem": "https://www.themoviedb.org/t/p/w600_and_h900_bestv2/mwrtY2vywSnN8hRmwoCWinoUgyJ.jpg",
+    "link": "https://www.imdb.com/title/tt10872600/",
+    "diretor": "Jon Watts",
+    "genero": ["Ação", "Aventura", "Ficção Científica"]
+  },
+  {
+    "nome": "Parasita",
+    "ano": 2019,
+    "descricao": "Uma família pobre coreana elabora um plano inteligente para se infiltrar na casa de uma família rica, mas segredos perigosos ameaçam destruir tudo. Uma crítica social afiada e um thriller envolvente.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt6751668/",
+    "diretor": "Bong Joon-ho",
+    "genero": ["Thriller", "Comédia", "Drama"]
+  },
+  {
+    "nome": "Clube da Luta",
+    "ano": 1999,
+    "descricao": "Um homem insone e um vendedor de sabonetes formam um clube de luta underground que evolui para algo muito maior e mais perigoso. Um filme cult que questiona a sociedade de consumo.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNDIzNDU0YzEtYzE5Ni00ZjlkLTk5ZjgtNjM3NWE4YzA3Nzk3XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0137523/",
+    "diretor": "David Fincher",
+    "genero": ["Drama", "Thriller"]
+  },
+  {
+    "nome": "A Viagem de Chihiro",
+    "ano": 2001,
+    "descricao": "Uma menina de 10 anos chamada Chihiro entra em um mundo de espíritos e deve trabalhar em uma casa de banhos sobrenatural para libertar seus pais. Uma obra-prima da animação japonesa.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjlmZmI5MDctNDE2YS00YWE0LWE5ZWItZDBhYWQ0NTcxNWRhXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0245429/",
+    "diretor": "Hayao Miyazaki",
+    "genero": ["Animação", "Fantasia", "Aventura"]
+  },
+  {
+    "nome": "Cidade de Deus",
+    "ano": 2002,
+    "descricao": "Dois jovens seguem caminhos diferentes na violenta favela Cidade de Deus no Rio de Janeiro: um se torna fotógrafo, o outro um traficante perigoso. Um retrato cru e impactante da realidade das favelas cariocas.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BOTMwYjc5ZmItYTFjZC00ZGQ3LTlkNTMtMjZiNTZlMWQzNzI5XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0317248/",
+    "diretor": "Fernando Meirelles",
+    "genero": ["Crime", "Drama"]
+  },
+  {
+    "nome": "Vingadores: Ultimato",
+    "ano": 2019,
+    "descricao": "Após os eventos devastadores de 'Guerra Infinita', os Vingadores se reúnem para uma última tentativa de reverter as ações de Thanos e restaurar o equilíbrio do universo, custe o que custar.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt4154796/",
+    "diretor": "Anthony & Joe Russo",
+    "genero": ["Ação", "Aventura", "Ficção Científica"]
+  },
+  {
+    "nome": "Batman: O Cavaleiro das Trevas",
+    "ano": 2008,
+    "descricao": "Quando a ameaça conhecida como Coringa emerge, causando caos em Gotham, Batman deve aceitar um dos maiores testes psicológicos e físicos de sua capacidade de lutar contra a injustiça.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0468569/",
+    "diretor": "Christopher Nolan",
+    "genero": ["Ação", "Crime", "Drama"]
+  },
+  {
+    "nome": "A Origem",
+    "ano": 2010,
+    "descricao": "Um ladrão especializado em extrair informações do subconsciente das pessoas durante o sonho é contratado para realizar a tarefa inversa: plantar uma ideia na mente de um alvo.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt1375666/",
+    "diretor": "Christopher Nolan",
+    "genero": ["Ação", "Aventura", "Ficção Científica"]
+  },
+  {
+    "nome": "Forrest Gump: O Contador de Histórias",
+    "ano": 1994,
+    "descricao": "A história dos Estados Unidos através das décadas é contada pelos olhos de um homem do Alabama com um QI baixo, mas cujas boas intenções o levam a viver eventos históricos extraordinários.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNWIwODRlZTUtY2U3ZS00Yzg1LWJhNzYtMmZiYmEyNmU1NjMzXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0109830/",
+    "diretor": "Robert Zemeckis",
+    "genero": ["Drama", "Comédia", "Romance"]
+  },
+  {
+    "nome": "Matrix",
+    "ano": 1999,
+    "descricao": "Um programador de computador descobre que a realidade que ele conhece é uma simulação elaborada e se junta a uma rebelião para lutar contra as máquinas que controlam a humanidade.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0133093/",
+    "diretor": "Lana & Lilly Wachowski",
+    "genero": ["Ação", "Ficção Científica"]
+  },
+  {
+    "nome": "Guardiões da Galáxia Vol. 3",
+    "ano": 2023,
+    "descricao": "Ainda se recuperando da perda de Gamora, Peter Quill reúne sua equipe para defender o universo e proteger um dos seus. Uma missão que pode levar ao fim dos Guardiões como os conhecemos.",
+    "imagem": "https://www.themoviedb.org/t/p/w600_and_h900_face/xXQxLeJ1PdgL8k56WGphreTDGk3.jpg",
+    "link": "https://www.imdb.com/title/tt6791350/",
+    "diretor": "James Gunn",
+    "genero": ["Ação", "Aventura", "Comédia"]
+  },
+  {
+    "nome": "Homem-Aranha no Aranhaverso",
+    "ano": 2018,
+    "descricao": "O jovem Miles Morales se torna o Homem-Aranha de sua realidade e cruza o caminho com cinco contrapartes de outras dimensões para impedir uma ameaça que pode destruir todas as realidades.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt4633694/",
+    "diretor": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+    "genero": ["Animação", "Ação", "Aventura"]
+  },
+  {
+    "nome": "Coringa",
+    "ano": 2019,
+    "descricao": "Em Gotham City, o comediante fracassado Arthur Fleck busca conexão enquanto vaga pelas ruas. Isolado, intimidado e desconsiderado pela sociedade, ele inicia uma descida lenta para a loucura.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNGVjNWI4ZGUtNzE0MS00YTJmLWE0ZDctN2ZiYTk2YmI3NTYyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt7286456/",
+    "diretor": "Todd Phillips",
+    "genero": ["Crime", "Drama", "Suspense"]
+  },
+  {
+    "nome": "Pulp Fiction: Tempo de Violência",
+    "ano": 1994,
+    "descricao": "As vidas de dois assassinos de aluguel, um boxeador, a esposa de um gângster e um casal de assaltantes se entrelaçam em quatro contos de violência e redenção.",
+    "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/tptjnB2LDbuUWya9Cx5sQtv5hqb.jpg",
+    "link": "https://www.imdb.com/title/tt0110912/",
+    "diretor": "Quentin Tarantino",
+    "genero": ["Crime", "Drama"]
+  },
+  {
+    "nome": "O Senhor dos Anéis: O Retorno do Rei",
+    "ano": 2003,
+    "descricao": "Gandalf e Aragorn lideram o Mundo dos Homens contra o exército de Sauron para desviar seu olhar de Frodo e Sam, que se aproximam da Montanha da Perdição com o Um Anel.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNzA5ZDNlZWMtM2NhNS00NDJjLTk4NDItYTRmY2EwMWZlMTY3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0167260/",
+    "diretor": "Peter Jackson",
+    "genero": ["Ação", "Aventura", "Fantasia"]
+  },
+  {
+    "nome": "Duna",
+    "ano": 2021,
+    "descricao": "Paul Atreides, um jovem brilhante e talentoso, deve viajar para o planeta mais perigoso do universo para garantir o futuro de sua família e de seu povo, enquanto forças malévolas explodem em conflito.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMDQ0NjgyN2YtNWViNS00YjA3LTkxNDktYzFkZTExZGMxZDkxXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt1160419/",
+    "diretor": "Denis Villeneuve",
+    "genero": ["Ficção Científica", "Aventura", "Drama"]
+  },
+  {
+    "nome": "Mad Max: Estrada da Fúria",
+    "ano": 2015,
+    "descricao": "Em um deserto pós-apocalíptico, uma mulher se rebela contra um tirano em busca de sua terra natal com a ajuda de um grupo de prisioneiras e um andarilho chamado Max.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BN2EwM2I5OWMtMGQyMi00Zjg1LWJkNTctZTdjYTA4OGUwZjMyXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt1392190/",
+    "diretor": "George Miller",
+    "genero": ["Ação", "Aventura", "Ficção Científica"]
+  },
+  {
+    "nome": "Gladiador",
+    "ano": 2000,
+    "descricao": "Um general romano é traído e sua família assassinada por um imperador corrupto. Ele busca vingança, tornando-se um gladiador e desafiando o poder do império.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMDliMmNhNDEtODUyOS00MjNlLTgxODEtN2U3NzIxMGVkZTA1L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0172495/",
+    "diretor": "Ridley Scott",
+    "genero": ["Ação", "Aventura", "Drama"]
+  },
+  {
+    "nome": "Django Livre",
+    "ano": 2012,
+    "descricao": "Com a ajuda de um caçador de recompensas alemão, um escravo liberto parte para resgatar sua esposa de um brutal proprietário de uma plantação no Mississippi.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt1853728/",
+    "diretor": "Quentin Tarantino",
+    "genero": ["Faroeste", "Drama"]
+  },
+  {
+    "nome": "O Lobo de Wall Street",
+    "ano": 2013,
+    "descricao": "Baseado na história de Jordan Belfort, desde sua ascensão como um rico corretor da bolsa vivendo uma vida de excessos até sua queda envolvendo crime, corrupção e o governo federal.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0993846/",
+    "diretor": "Martin Scorsese",
+    "genero": ["Biografia", "Comédia", "Crime"]
+  },
+  {
+    "nome": "O Grande Hotel Budapeste",
+    "ano": 2014,
+    "descricao": "As aventuras de Gustave H, um lendário concierge de um famoso hotel europeu no período entre guerras, e Zero Moustafa, o mensageiro que se torna seu amigo e protegido de maior confiança.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMzM5NjUxOTEyMl5BMl5BanBnXkFtZTgwNjEyMDM0MDE@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt2278388/",
+    "diretor": "Wes Anderson",
+    "genero": ["Comédia", "Aventura", "Drama"]
+  },
+  {
+    "nome": "O Iluminado",
+    "ano": 1980,
+    "descricao": "Jack Torrance torna-se o zelador de inverno do isolado Hotel Overlook, na esperança de curar seu bloqueio de escritor. Ele se instala com sua esposa e filho, mas uma presença sinistra no hotel o leva à violência.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BZWFlYmY2MGEtZjVkYS00YzU4LTg0YjQtYzY1ZGE3NTA5NGQxXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0081505/",
+    "diretor": "Stanley Kubrick",
+    "genero": ["Terror", "Drama", "Mistério"]
+  },
+  {
+    "nome": "O Exorcista",
+    "ano": 1973,
+    "descricao": "Quando uma jovem é possuída por uma entidade demoníaca misteriosa, sua mãe busca a ajuda de dois padres para salvá-la, em uma batalha aterrorizante entre o bem e o mal.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BYjhmMGMxZDYtMTkyNy00YWVmLTgyYmUtYTU3ZjcwNTBjN2I1XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt0070047/",
+    "diretor": "William Friedkin",
+    "genero": ["Terror"]
+  },
+  {
+    "nome": "Corra!",
+    "ano": 2017,
+    "descricao": "Um jovem fotógrafo negro se prepara para conhecer os pais de sua namorada branca. O que começa como um nervosismo comum logo se transforma em um pesadelo quando ele descobre um segredo sombrio e perturbador.",
+    "imagem": "https://br.web.img3.acsta.net/pictures/17/04/19/21/08/577190.jpg",
+    "link": "https://www.imdb.com/title/tt5052448/",
+    "diretor": "Jordan Peele",
+    "genero": ["Terror", "Mistério", "Suspense"]
+  },
+  {
+    "nome": "Dragon Ball Super: Broly",
+    "ano": 2018,
+    "descricao": "Goku e Vegeta encontram Broly, um poderoso guerreiro Saiyajin diferente de qualquer outro que já enfrentaram. Uma batalha feroz se desenrola, testando os limites de seus poderes.",
+    "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/tuay76gZt7kOIb806hTzIktsQDT.jpg",
+    "link": "https://www.imdb.com/title/tt7961060/",
+    "diretor": "Tatsuya Nagamine",
+    "genero": ["Animação", "Ação", "Fantasia"]
+  },
+  {
+    "nome": "Your Name. (Kimi no Na wa)",
+    "ano": 2016,
+    "descricao": "Dois adolescentes, uma garota do campo e um garoto de Tóquio, descobrem que estão misteriosamente trocando de corpo. Eles começam a se comunicar e formar uma conexão, mas um desastre iminente ameaça separá-los.",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BODRmZDVmNzUtZDA4ZC00NjhkLWI2M2UtN2M0ZDIzNDcxYThjL2ltYWdlXkEyXkFqcGdeQXVyNTk0MzMzODA@._V1_FMjpg_UX1000_.jpg",
+    "link": "https://www.imdb.com/title/tt5311514/",
+    "diretor": "Makoto Shinkai",
+    "genero": ["Animação", "Drama", "Fantasia", "Romance"]
+  },
+  {
+    "nome": "Akira",
+    "ano": 1988,
+    "descricao": "Em uma Neo-Tóquio distópica, o líder de uma gangue de motoqueiros tenta salvar seu amigo que adquiriu perigosos poderes telecinéticos, atraindo a atenção de um projeto secreto do governo.",
+    "imagem": "https://image.tmdb.org/t/p/original/5KlRFKKSbyCiyYpZSS3A6G5bW0K.jpg",
+    "link": "https://www.imdb.com/title/tt0094625/",
+    "diretor": "Katsuhiro Otomo",
+    "genero": ["Animação", "Ação", "Ficção Científica"]
+  },
+  {
+    "nome": "O Fantasma do Futuro",
+    "ano": 1995,
+    "descricao": "Em um futuro cyberpunk, uma policial ciborgue caça um misterioso hacker conhecido como 'Mestre dos Fantoches', em uma jornada que a faz questionar sua própria identidade e existência.",
+    "imagem": "https://media.themoviedb.org/t/p/w300_and_h450_face/4YgDy47HKxcSwUPQWrg0J39lEZA.jpg",
+    "link": "https://www.imdb.com/title/tt0113568/",
+    "diretor": "Mamoru Oshii",
+    "genero": ["Animação", "Ação", "Ficção Científica", "Mistério"]
+  }
+]

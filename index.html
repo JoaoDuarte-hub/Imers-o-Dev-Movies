@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎬 Catálogo de Filmes</h1>
+            <p>Descubra uma coleção de filmes incríveis</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="controls">
+            <div class="search-container">
+                <input type="search" id="searchInput" placeholder="Buscar por título, diretor, gênero...">
+            </div>
+            <div class="buttons-container">
+                <button id="fetchMovies" class="btn-primary">🍿 Buscar Filmes</button>
+                <button id="clearMovies" class="btn-secondary">
+                    🗑️ Limpar Lista
+                </button>
+            </div>
+        </section>
+
+        <section id="moviesContainer" class="movies-grid">
+            <!-- Os filmes serão inseridos aqui via JavaScript -->
+        </section>
+
+        <!-- Template para o cartão de filme -->
+        <template id="movieTemplate">
+            <div class="movie-card">
+                <img src="" alt="" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title"></h3>
+                    <p class="movie-year"></p>
+                    <p class="movie-director"></p>
+                    <p class="movie-description"></p>
+                    <div class="movie-genres"></div>
+                    <a href="#" target="_blank" class="movie-link btn-primary">Ver no IMDB</a>
+                </div>
+            </div>
+        </template>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Carregando filmes...</p>
+        </div>
+
+        <div id="errorMessage" class="error hidden">
+            <p>❌ Erro ao carregar os filmes. Verifique se o arquivo data.json está correto.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Catálogo de Filmes - Desenvolvido com JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
